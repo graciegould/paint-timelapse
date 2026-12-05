@@ -1,0 +1,12 @@
+# Secrets never belong in this public repo.
+.env
+.env.*
+*.pem
+*.key
+
+# Editor and system clutter.
+.DS_Store
+.vscode/
+.idea/
+*.log
+node_modules/
